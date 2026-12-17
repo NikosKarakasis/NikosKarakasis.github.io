@@ -1,13 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Post | Nikos Karakasis</title>
-  <link rel="icon" href="data:,">
+  <meta name="description" content="Nikos Karakasis: aspiring data scientist and machine learning engineer, building data science and ML projects end to end.">
+  <script>
+    /* Set the theme before first paint: a saved choice wins, otherwise follow the OS. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main><article id="post"></article></main>
-  <script type="module" src="js/blog.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Nikos Karakasis, home">Nikos Karakasis<span>.</span></a>
+    <nav class="links" aria-label="Site">
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="blog.html">Blog</a>
+      <a href="cv.html">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="Switch color theme">
+      <span class="dot" aria-hidden="true"></span><span class="label">dark</span>
+    </button>
+  </div>
+</header>
+
+<main id="main" class="post-page">
+  <div class="wrap">
+    <article id="post" aria-live="polite"><p class="muted">Loading post…</p></article>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap mono">Nikos Karakasis, plotted on graph paper.</div>
+</footer>
+<script type="module" src="js/theme.js"></script>
+<script type="module" src="js/blog.js"></script>
 </body>
 </html>

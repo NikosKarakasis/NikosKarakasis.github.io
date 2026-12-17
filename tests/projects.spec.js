@@ -54,3 +54,26 @@ test('malformed projects.json shows a friendly message, no page error', async ({
   await expect(page.locator('#projects-grid .load-error')).toBeVisible();
   expect(errors).toEqual([]);
 });
+
+test('cards draw their figure and stats from projects.json', async ({ page }) => {
+  await page.goto('index.html');
+  for (const p of projects.filter((x) => x.figure)) {
+    const card = page.locator(`.project-card[data-id="${p.id}"]`);
+    await expect(card.locator('.fig')).toBeVisible();
+    await expect(card.locator('.fig-cap')).toContainText(p.figure.caption);
+    if (p.figure.type === 'bars') await expect(card.locator('.fig .fill')).toHaveCount(p.figure.bars.length);
+  }
+  for (const p of projects.filter((x) => x.stats)) {
+    await expect(page.locator(`.project-card[data-id="${p.id}"] .stats > div`)).toHaveCount(p.stats.length);
+  }
+});
+
+test('a bars figure with a bad width is clamped, not overflowing', async ({ page }) => {
+  const bad = { ...extra, id: 'bad-bars', figure: { type: 'bars', caption: 'fig. x', bars: [{ label: 'Too wide', value: '?', width: 500 }] } };
+  await page.route('**/projects.json', (route) =>
+    route.fulfill({ contentType: 'application/json', body: JSON.stringify([...projects, bad]) }));
+  await page.setViewportSize({ width: 375, height: 800 });
+  await page.goto('index.html');
+  await expect(page.locator('.project-card[data-id="bad-bars"] .fill')).toHaveAttribute('style', /width: 100%/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375);
+});
