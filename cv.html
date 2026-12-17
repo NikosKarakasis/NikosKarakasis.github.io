@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV | Nikos Karakasis</title>
+  <meta name="description" content="Nikos Karakasis: aspiring data scientist and machine learning engineer, building data science and ML projects end to end.">
+  <script>
+    /* Set the theme before first paint: a saved choice wins, otherwise follow the OS. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cv.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Nikos Karakasis, home">Nikos Karakasis<span>.</span></a>
+    <nav class="links" aria-label="Site">
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="blog.html">Blog</a>
+      <a href="cv.html">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="Switch color theme">
+      <span class="dot" aria-hidden="true"></span><span class="label">dark</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="cv-actions wrap no-print">
+    <a class="btn primary" href="cv.pdf" download>Download PDF</a>
+    <a class="btn" href="index.html">Back to the portfolio</a>
+  </div>
+
+  <!-- ===== EDIT YOUR CV BELOW, then run: npm run cv (rebuilds cv.pdf) ===== -->
+  <article id="cv" class="cv wrap">
+    <header class="cv-head">
+      <div>
+        <h1>Nikos Karakasis</h1>
+        <p class="cv-role">Aspiring Data Scientist → Machine Learning Engineer</p>
+      </div>
+      <ul class="cv-contact">
+        <li>PLACEHOLDER email</li>
+        <li><a href="https://github.com/NikosKarakasis">github.com/NikosKarakasis</a></li>
+        <li><a href="https://nikoskarakasis.github.io">nikoskarakasis.github.io</a></li>
+        <li>PLACEHOLDER city, country</li>
+      </ul>
+    </header>
+
+    <section class="cv-section">
+      <h2>Summary</h2>
+      <p>Student building data science and machine learning projects end to end: cleaning data, testing hypotheses, training and evaluating models against baselines, and shipping them as apps and APIs people can use.</p>
+    </section>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>PLACEHOLDER degree, major</h3><span class="cv-meta">PLACEHOLDER dates</span></div>
+        <p>PLACEHOLDER school name. Relevant courses: Advanced Data Science (CAP 3764), Intro to Data Science, Python Programming II (COD 3045).</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Skills</h2>
+      <dl class="cv-skills">
+        <dt>Languages</dt><dd>Python, TypeScript, SQL</dd>
+        <dt>Data &amp; ML</dt><dd>pandas, scikit-learn, XGBoost, SHAP, SciPy, time-series forecasting, hypothesis testing</dd>
+        <dt>Apps &amp; tools</dt><dd>Streamlit, FastAPI, React, DuckDB, Plotly, Power BI, Git</dd>
+      </dl>
+    </section>
+
+    <section class="cv-section">
+      <h2>Projects</h2>
+      <div id="cv-projects"></div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Experience</h2>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>PLACEHOLDER role, organization</h3><span class="cv-meta">PLACEHOLDER dates</span></div>
+        <p>PLACEHOLDER one or two lines on what you did and the result.</p>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap mono">Nikos Karakasis, plotted on graph paper.</div>
+</footer>
+<script type="module" src="js/theme.js"></script>
+<script type="module" src="js/cv.js"></script>
+</body>
+</html>

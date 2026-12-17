@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "bash tests/run-all.sh"
+    "test": "bash tests/run-all.sh",
+    "cv": "node scripts/build-cv-pdf.mjs"
   },
   "keywords": [],
   "author": "",
