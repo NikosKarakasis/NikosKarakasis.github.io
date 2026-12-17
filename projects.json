@@ -1,0 +1,34 @@
+[
+  {
+    "id": "seoul-bike-forecasting",
+    "title": "Seoul Bike Demand Forecasting",
+    "summary": "Forecasts hourly bike rentals in Seoul from 8,760 hourly records. A tuned XGBoost model is checked with an 11-week rolling backtest and served through a FastAPI service and a Streamlit app.",
+    "highlight": "R² 0.967 · 61% lower error than the best baseline",
+    "tags": ["Python", "XGBoost", "SHAP", "Time series", "FastAPI", "Streamlit"],
+    "repo": "https://github.com/NikosKarakasis/CAP_3764_2026_Fall_Team_5"
+  },
+  {
+    "id": "sleep-health-dashboard",
+    "title": "Sleep Health Analysis & Prediction",
+    "summary": "Interactive dashboard on a 100k-row sleep dataset: outlier cleaning, correlation analysis, a Welch's t-test showing that people who work more hours sleep significantly less, and a Decision Tree that predicts whether someone felt rested. Started as an Intro to Data Science class project.",
+    "highlight": "Hypothesis test + ML model on 100k rows",
+    "tags": ["Python", "pandas", "scikit-learn", "SciPy", "Plotly", "Streamlit"],
+    "repo": "https://github.com/NikosKarakasis/Sleep-Health-Analysis-Prediction-Dashboard"
+  },
+  {
+    "id": "real-hourly",
+    "title": "Real Hourly",
+    "summary": "Shows rideshare drivers what they really earn per hour after gas, car wear, empty miles and taxes, built on 20.9M real NYC Uber/Lyft trips. In-browser OCR reads earnings screenshots, and a schedule coach searches all 168 hours of the week for better shifts.",
+    "highlight": "App says $28.69/hr, the real rate is $15.19/hr",
+    "tags": ["TypeScript", "React", "DuckDB", "Tesseract.js", "Data analysis"],
+    "repo": "https://github.com/NikosKarakasis/Real_Hourly"
+  },
+  {
+    "id": "work-for-it",
+    "title": "Work For It (RepLock)",
+    "summary": "Hackathon project: a browser extension that blocks short-form video feeds until you finish a camera-verified workout. On-device pose detection counts real reps, and no video ever leaves your machine.",
+    "highlight": "Computer vision that turns doomscrolling into reps",
+    "tags": ["Computer vision", "Pose estimation", "Browser extension"],
+    "repo": "https://github.com/NikosKarakasis/Work-For-It"
+  }
+]
