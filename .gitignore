@@ -2,3 +2,8 @@ node_modules/
 test-results/
 playwright-report/
 .superpowers/
+
+# Private: kept on this computer only (not published)
+brief/
+CLAUDE.md
+design/

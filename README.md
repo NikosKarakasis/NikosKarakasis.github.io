@@ -67,6 +67,4 @@ css/  js/  assets/img/                    styles, scripts, images
 projects.json posts.json posts/           your content
 scripts/build-cv-pdf.mjs                  cv.html → cv.pdf
 tests/                                    Playwright checks
-brief/                                    the project brief and decision log
-design/                                   the 3 design directions I picked from
 ```
