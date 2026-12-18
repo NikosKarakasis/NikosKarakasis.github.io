@@ -4,7 +4,7 @@ My portfolio site: projects, a blog and my CV. Aspiring data scientist → machi
 
 **Live:** https://nikoskarakasis.github.io
 
-It's plain HTML, CSS and JavaScript with **no build step**. GitHub Pages serves the files exactly as they are. Projects and blog posts live in small data files, so updating the site never means touching HTML.
+It's plain HTML, CSS and JavaScript with **no build step**. The empty `.nojekyll` file tells GitHub Pages to serve the files exactly as they are. Don't delete it, or the blog posts break. Projects and blog posts live in small data files, so updating the site never means touching HTML.
 
 ## Add a project
 

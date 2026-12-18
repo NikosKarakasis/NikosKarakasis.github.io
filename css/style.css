@@ -371,3 +371,11 @@ nav.links a[aria-current="page"] { color: var(--ink); text-decoration: underline
 .about-text .story { font-size: 1.05rem; color: var(--muted); }
 .lede-facts { display: block; margin-top: 10px; font-family: var(--mono); font-size: .78rem; color: var(--muted); }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* ---------- Final review fixes: long unbroken text never widens the page ---------- */
+.project-card, .project-card * { min-width: 0; overflow-wrap: anywhere; }
+.flow span { white-space: normal; max-width: 100%; }
+.post-item, .post-item * { min-width: 0; overflow-wrap: anywhere; }
+.post-content { overflow-wrap: anywhere; }
+.post-content table { display: block; overflow-x: auto; max-width: 100%; border-collapse: collapse; }
+.post-content th, .post-content td { border: 1px solid var(--rule); padding: 6px 10px; overflow-wrap: normal; }
+#post { min-width: 0; }
