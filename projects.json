@@ -3,15 +3,16 @@
     "id": "seoul-bike-forecasting",
     "title": "Seoul Bike Demand Forecasting",
     "kind": "3-person class project, CAP 3764",
-    "summary": "Forecasts hourly bike rentals in Seoul a week ahead. I built and compared Linear Regression, Random Forest and XGBoost models on engineered time-series features, explained them with SHAP, and served the tuned XGBoost model through a FastAPI service. It beat all three baselines in every week of an 11-week rolling backtest.",
+    "summary": "Forecasts hourly bike rentals in Seoul one hour ahead. I built and compared Linear Regression, Random Forest and XGBoost models on engineered time-series features, explained them with SHAP, and served the tuned XGBoost model through a FastAPI service. It beat all three baselines in every week of an 11-week rolling backtest.",
     "figure": {
       "type": "bars",
-      "caption": "fig. 1, avg MAE over 11 backtest weeks",
-      "note": "lower is better",
+      "caption": "fig. 1, average error over 11 weeks",
+      "note": "shorter = better",
       "bars": [
-        { "label": "Persistence (strongest baseline)", "value": "reference", "width": 100, "tone": "ghost" },
-        { "label": "Tuned XGBoost, MAE 86.8", "value": "54% lower", "width": 46, "tone": "c1", "valueTone": "delta" }
-      ]
+        { "label": "Simple rule: \"same as last hour\"", "value": "off by 190 bikes/hr", "width": 100, "tone": "c2" },
+        { "label": "My tuned XGBoost model", "value": "off by 87 bikes/hr", "width": 45.7, "tone": "c1" }
+      ],
+      "takeaway": "My model's average error is 54% smaller than the best simple rule's."
     },
     "stats": [
       { "value": "11/11", "label": "weeks beat all baselines", "tone": "delta" },
@@ -28,12 +29,13 @@
     "summary": "Shows rideshare drivers what they really earn per hour after gas, car wear, empty miles and taxes, built on 20.9M real NYC Uber/Lyft trips. In-browser OCR reads earnings screenshots, and a schedule coach searches every hour of the week for better shifts. The public data has no driver IDs, so idle time and empty miles are labeled, adjustable assumptions.",
     "figure": {
       "type": "bars",
-      "caption": "fig. 2, sample driver, modeled",
+      "caption": "fig. 2, one sample driver (modeled)",
       "note": "$ per hour",
       "bars": [
-        { "label": "What the app says", "value": "$28.69", "width": 100, "tone": "c2" },
-        { "label": "After gas, wear, empty miles, taxes", "value": "$15.19", "width": 52.9, "tone": "c1" }
-      ]
+        { "label": "What the app says the driver earns", "value": "$28.69/hr", "width": 100, "tone": "c2" },
+        { "label": "What the driver keeps after gas, car wear, empty miles and taxes", "value": "$15.19/hr", "width": 52.9, "tone": "c1" }
+      ],
+      "takeaway": "This driver keeps only about half (53%) of what the app shows."
     },
     "stats": [
       { "value": "20.9M", "label": "NYC Uber/Lyft trips" },

@@ -47,10 +47,10 @@
     <span class="lede-facts">FIU Honors College · GPA 3.81 · Miami, FL · graduating Dec 2027</span></p>
 
   <figure class="plot" aria-describedby="plot-desc">
-    <p id="plot-desc" class="visually-hidden">Chart: career trajectory from aspiring data scientist now toward machine learning engineer next.</p>
+    <p id="plot-desc" class="visually-hidden">Chart: career trajectory from aspiring data scientist now toward machine learning engineer next. One button per year opens the classes, projects and milestones of that year.</p>
     <figcaption class="plot-head">
       <span class="mono muted">fig. 0, trajectory</span>
-      <span class="mono muted">solid = done, dotted = planned</span>
+      <span class="mono muted">solid = done, dotted = planned · point at a dot to see that year</span>
     </figcaption>
     <div class="plot-area">
       <span class="axis-label y mono">depth</span>
@@ -73,6 +73,7 @@
       <div class="anno now"><span class="mono">now</span>Aspiring data scientist</div>
       <div class="anno next"><span class="mono">next</span>Machine learning engineer</div>
       <span class="axis-label x mono">time</span>
+      <div id="yr-panel" class="yr-panel" hidden></div>
     </div>
   </figure>
 
@@ -142,6 +143,8 @@
   <div class="wrap mono">Nikos Karakasis, plotted on graph paper.</div>
 </footer>
 <script type="module" src="js/theme.js"></script>
+<script type="module" src="js/anchor.js"></script>
+<script type="module" src="js/timeline.js"></script>
 <script type="module" src="js/projects.js"></script>
 <script type="module" src="js/blog.js"></script>
 </body>

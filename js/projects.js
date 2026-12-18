@@ -12,7 +12,7 @@ function el(tag, className, text) {
 const TONES = ['c1', 'c2', 'ghost'];
 const clampWidth = (w) => Math.min(100, Math.max(0, Number(w) || 0));
 
-/** Horizontal bars: [{label, value, width 0-100, tone c1|c2|ghost, valueTone?}] */
+/** Horizontal bars: [{label, value, width 0-100, tone c1|c2|ghost, valueTone?}], plus an optional one-line `takeaway`. */
 function barsFigure(fig) {
   const wrap = el('div', 'bars');
   for (const b of fig.bars || []) {
@@ -26,7 +26,9 @@ function barsFigure(fig) {
     row.append(label, track);
     wrap.append(row);
   }
-  return [wrap];
+  const out = [wrap];
+  if (fig.takeaway) out.push(el('p', 'finding', fig.takeaway));
+  return out;
 }
 
 /** Pipeline of steps; the last step is highlighted. Optional `finding` line below. */

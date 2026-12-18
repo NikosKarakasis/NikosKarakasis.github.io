@@ -22,6 +22,10 @@ It's plain HTML, CSS and JavaScript with **no build step**. The empty `.nojekyll
 
 To remove the sample post, delete `posts/hello-world.md` and its entry in `posts.json`.
 
+## Update the year dots on the home chart
+
+Each dot on the chart at the top of the home page is one entry in `timeline.json`: `{ "year": "2027", "title": "…", "classes": [], "projects": [], "milestones": [] }`. Add a new year at the **end**: the last entry sits on the "now" point, and the others spread out along the line by themselves. Empty lists are skipped.
+
 ## Update the CV
 
 Edit the text in `cv.html` (between the "EDIT YOUR CV BELOW" comment and `</article>`), then run `npm run cv` to rebuild `cv.pdf`. The Projects section fills itself from `projects.json`.
@@ -39,7 +43,7 @@ Edit the text in `cv.html` (between the "EDIT YOUR CV BELOW" comment and `</arti
 | `stats` | no | Up to 3 `{ "value": "0.967", "label": "R² on test week" }`. Add `"tone": "delta"` for green |
 | `figure` | no | The small chart at the top of the card, one of these 3 types: |
 
-- **bars:** `{ "type": "bars", "caption": "fig. 1, …", "note": "lower is better", "bars": [ { "label": "Baseline", "value": "reference", "width": 100, "tone": "ghost" }, { "label": "My model", "value": "61% lower", "width": 39, "tone": "c1", "valueTone": "delta" } ] }`. `width` is 0–100 (% of the bar), and `tone` is `c1` (blue), `c2` (pink) or `ghost` (dashed).
+- **bars:** `{ "type": "bars", "caption": "fig. 1, …", "note": "shorter bar = better", "bars": [ { "label": "Simple rule", "value": "off by 190", "width": 100, "tone": "c2" }, { "label": "My model", "value": "off by 87", "width": 46, "tone": "c1" } ], "takeaway": "One plain sentence saying what the bars show." }`. `width` is 0–100 (% of the bar), and `tone` is `c1` (blue), `c2` (pink) or `ghost` (dashed). Put real numbers with units in `value` and keep `takeaway` to one sentence a non-expert understands.
 - **flow:** `{ "type": "flow", "caption": "…", "steps": ["raw data", "clean", "model"], "finding": "One-line result." }`. The last step is highlighted.
 - **points:** `{ "type": "points", "caption": "…", "image": "assets/img/pose.svg", "points": ["…", "…"] }`.
 
@@ -65,6 +69,7 @@ npm test                         # every check in brief/05-the-check.md
 index.html blog.html post.html cv.html   pages (the header/nav is repeated in each)
 css/  js/  assets/img/                    styles, scripts, images
 projects.json posts.json posts/           your content
+timeline.json                             the year dots on the home chart
 scripts/build-cv-pdf.mjs                  cv.html → cv.pdf
 tests/                                    Playwright checks
 ```

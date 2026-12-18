@@ -1,0 +1,30 @@
+[
+  {
+    "year": "2023",
+    "title": "First computer science class",
+    "classes": ["CS for Everyone", "Engineering Drawing"],
+    "projects": [],
+    "milestones": ["1st place, Riders Robotics District League hackathon (Oct)", "Dual enrollment at FIU while in high school"]
+  },
+  {
+    "year": "2024",
+    "title": "Started at FIU",
+    "classes": ["Java Programming", "Intro to CAD for Mechanical Engineering", "Public Speaking"],
+    "projects": [],
+    "milestones": ["Graduated high school in the top 5% of my class", "Started a B.S. at FIU, Honors College", "Dean's List"]
+  },
+  {
+    "year": "2025",
+    "title": "Switched to Data Science & AI",
+    "classes": ["Calculus II", "Discrete Structures", "Applied Linear Structures for Computing (linear algebra)", "Physics with Calculus I", "Professional & Technical Writing"],
+    "projects": [],
+    "milestones": ["Changed my major to Data Science & AI", "Production Assistant at JK Powder Coating", "Dean's List"]
+  },
+  {
+    "year": "2026",
+    "title": "Building ML projects",
+    "classes": ["Intro to Data Science", "Python Programming II", "Computational Thinking", "Data Structures", "Artificial Intelligence", "Advanced Data Science", "Statistics I"],
+    "projects": ["Sleep Health Analysis & Prediction", "Work For It (ShellHacks)", "Real Hourly", "Seoul Bike Demand Forecasting"],
+    "milestones": ["Associate in Arts, FIU", "Dean's List"]
+  }
+]
