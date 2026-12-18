@@ -1,0 +1,6 @@
+{
+  "id": "test-fixture-private",
+  "title": "A deliberately very long project title that keeps going to check wrapping at phone width ok",
+  "summary": "Fixture entry with no image, repo or demo (like a private repo).",
+  "tags": ["Fixture", "Supercalifragilisticexpialidocious-long-tag"]
+}

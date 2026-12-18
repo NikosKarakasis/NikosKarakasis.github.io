@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nikos Karakasis — Data Science Portfolio</title>
+  <meta name="description" content="Nikos Karakasis: aspiring data scientist and machine learning engineer, building data science and ML projects end to end.">
+  <script>
+    /* Set the theme before first paint: a saved choice wins, otherwise follow the OS. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Nikos Karakasis, home">Nikos Karakasis<span>.</span></a>
+    <nav class="links" aria-label="Site">
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="blog.html">Blog</a>
+      <a href="cv.html">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="Switch color theme">
+      <span class="dot" aria-hidden="true"></span><span class="label">dark</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO: the tagline drawn as a trajectory on a chart -->
+<div class="hero wrap">
+  <h1>Nikos Karakasis</h1>
+  <p class="lede"><strong>Data Science &amp; AI student at Florida International University</strong>, building data science and ML projects end to end, from cleaning data and testing hypotheses to training models and shipping them as apps people can use. <strong>Looking for data science and ML internships.</strong>
+    <span class="lede-facts">FIU Honors College · GPA 3.81 · Miami, FL · graduating Dec 2027</span></p>
+
+  <figure class="plot" aria-describedby="plot-desc">
+    <p id="plot-desc" class="visually-hidden">Chart: career trajectory from aspiring data scientist now toward machine learning engineer next.</p>
+    <figcaption class="plot-head">
+      <span class="mono muted">fig. 0, trajectory</span>
+      <span class="mono muted">solid = done, dotted = planned</span>
+    </figcaption>
+    <div class="plot-area">
+      <span class="axis-label y mono">depth</span>
+      <svg viewBox="0 0 600 230" preserveAspectRatio="none" aria-hidden="true">
+        <line class="tick" x1="0" y1="57" x2="600" y2="57"/>
+        <line class="tick" x1="0" y1="115" x2="600" y2="115"/>
+        <line class="tick" x1="0" y1="172" x2="600" y2="172"/>
+        <line class="tick" x1="150" y1="0" x2="150" y2="230"/>
+        <line class="tick" x1="300" y1="0" x2="300" y2="230"/>
+        <line class="tick" x1="450" y1="0" x2="450" y2="230"/>
+        <path class="band" d="M0 226 C 120 222, 200 196, 260 160 L 260 230 L 0 230 Z"/>
+        <path class="curve" d="M0 226 C 120 222, 200 196, 260 160"/>
+        <path class="curve-future" d="M260 160 C 330 118, 420 50, 560 30"/>
+        <line class="axis" x1="0" y1="0" x2="0" y2="230"/>
+        <line class="axis" x1="0" y1="230" x2="600" y2="230"/>
+      </svg>
+      <span class="pt halo" aria-hidden="true"></span>
+      <span class="pt pt-now" aria-hidden="true"></span>
+      <span class="pt pt-next" aria-hidden="true"></span>
+      <div class="anno now"><span class="mono">now</span>Aspiring data scientist</div>
+      <div class="anno next"><span class="mono">next</span>Machine learning engineer</div>
+      <span class="axis-label x mono">time</span>
+    </div>
+  </figure>
+
+  <div class="cta">
+    <a class="btn primary" href="#projects">See the projects</a>
+    <a class="btn" href="cv.pdf">Download CV</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head"><h2>About</h2></div>
+    <div class="about-grid">
+      <div class="about-text">
+        <img class="about-photo" src="assets/img/nikos.jpg" alt="Photo of Nikos Karakasis" width="120" height="120">
+        <p>I take data projects all the way through, so each one ends as something a person can open and use.</p>
+        <!-- STORY: to remove it, delete everything from here down to "END STORY". -->
+        <p class="story">I moved to the US from Argentina when I was 10. Robot characters in TV shows made me curious about machines that think, that curiosity turned into a love of coding, and it's why I'm working toward becoming a machine learning engineer.</p>
+        <!-- END STORY -->
+        <p class="story">Outside class I taught myself SQL and Power BI, led my team at ShellHacks, and keep going to hackathons and workshops to get hands-on with deep learning.</p>
+      </div>
+      <ol class="pipeline" aria-label="How a project goes">
+        <li>Clean<span class="mono">outliers, gaps</span></li>
+        <li>Test<span class="mono">hypotheses</span></li>
+        <li>Train<span class="mono">models</span></li>
+        <li>Evaluate<span class="mono">vs baselines</span></li>
+        <li>Ship<span class="mono">apps, APIs</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head"><h2>Projects</h2><span class="mono" id="projects-count"></span></div>
+      <div id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- BLOG: newest posts from posts.json -->
+  <section id="blog">
+    <div class="wrap">
+      <div class="sec-head"><h2>Latest posts</h2></div>
+      <ul id="posts-list" data-limit="3"></ul>
+      <a class="more-link" href="blog.html">All posts →</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head"><h2>Contact</h2></div>
+      <p class="big">Have a dataset or a role in mind? Get in touch.</p>
+      <ul class="contact-list">
+        <li><a href="mailto:nikoskarakasis.101@gmail.com">Email <span class="mono">nikoskarakasis.101@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/nikos-k" target="_blank" rel="noopener">LinkedIn <span class="mono">in/nikos-k</span></a></li>
+        <li><a href="https://github.com/NikosKarakasis" target="_blank" rel="noopener">GitHub <span class="mono">NikosKarakasis</span></a></li>
+        <li><a href="cv.pdf">CV <span class="mono">cv.pdf</span></a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap mono">Nikos Karakasis, plotted on graph paper.</div>
+</footer>
+<script type="module" src="js/theme.js"></script>
+<script type="module" src="js/projects.js"></script>
+<script type="module" src="js/blog.js"></script>
+</body>
+</html>

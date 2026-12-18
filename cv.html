@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV | Nikos Karakasis</title>
+  <meta name="description" content="Nikos Karakasis: aspiring data scientist and machine learning engineer, building data science and ML projects end to end.">
+  <script>
+    /* Set the theme before first paint: a saved choice wins, otherwise follow the OS. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Martian+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/cv.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Nikos Karakasis, home">Nikos Karakasis<span>.</span></a>
+    <nav class="links" aria-label="Site">
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="blog.html">Blog</a>
+      <a href="cv.html" aria-current="page">CV</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" type="button" aria-label="Switch color theme">
+      <span class="dot" aria-hidden="true"></span><span class="label">dark</span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <div class="cv-actions wrap no-print">
+    <a class="btn primary" href="cv.pdf" download>Download PDF</a>
+    <a class="btn" href="index.html">Back to the portfolio</a>
+  </div>
+
+  <!-- ===== EDIT YOUR CV BELOW, then run: npm run cv (rebuilds cv.pdf) ===== -->
+  <article id="cv" class="cv">
+    <header class="cv-head">
+      <div>
+        <h1>Nikos Karakasis</h1>
+        <p class="cv-role">Data Science &amp; AI student · seeking data science / ML internships</p>
+      </div>
+      <ul class="cv-contact">
+        <li><a href="mailto:nikoskarakasis.101@gmail.com">nikoskarakasis.101@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/nikos-k">linkedin.com/in/nikos-k</a></li>
+        <li><a href="https://github.com/NikosKarakasis">github.com/NikosKarakasis</a></li>
+        <li><a href="https://nikoskarakasis.github.io">nikoskarakasis.github.io</a></li>
+        <li>Miami, FL</li>
+      </ul>
+    </header>
+
+    <section class="cv-section">
+      <h2>Education</h2>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>B.S. Data Science &amp; Artificial Intelligence</h3><span class="cv-meta">Jun 2024 – Dec 2027</span></div>
+        <p>Florida International University, Miami, FL · Honors College · GPA 3.81/4.0</p>
+        <p class="cv-tags">Coursework: Intro to Data Science · Advanced Data Science · Artificial Intelligence · Programming II · Data Structures Fundamentals · Computational Thinking · Statistics · Calculus I &amp; II · Applied Linear Structures</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Skills</h2>
+      <dl class="cv-skills">
+        <dt>Programming</dt><dd>Python, SQL, Java, TypeScript</dd>
+        <dt>Data &amp; ML</dt><dd>pandas, NumPy, scikit-learn, XGBoost, SHAP, SciPy, MediaPipe; EDA, feature engineering, time-series forecasting, hypothesis testing, probability</dd>
+        <dt>Tools</dt><dd>Streamlit, FastAPI, Plotly, Matplotlib, Power BI, DuckDB, Excel, Git &amp; GitHub</dd>
+      </dl>
+    </section>
+
+    <section class="cv-section">
+      <h2>Projects</h2>
+      <div id="cv-projects"></div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Work experience</h2>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>Production Assistant, JK Powder Coating Services</h3><span class="cv-meta">Jun 2025 – Present · Miami, FL</span></div>
+        <p>Analyzed the company's customer data with Excel, Python and Plotly to show seasonal trends, helping the company plan for each season. Prepared metals for powder coating and kept the warehouse organized.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Leadership</h2>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>Volunteer Overseer, Miami-Dade Animal Services</h3><span class="cv-meta">Jul 2022 – Dec 2023 · Miami, FL</span></div>
+        <p>Supervised and trained new volunteers, and worked with 20+ volunteers and staff to keep daily shelter operations running and match pets with owners.</p>
+      </div>
+    </section>
+
+    <section class="cv-section">
+      <h2>Awards</h2>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>1st place, Riders Robotics District League hackathon</h3><span class="cv-meta">Oct 2023</span></div>
+      </div>
+      <div class="cv-item">
+        <div class="cv-item-head"><h3>Top 5% of graduating class, Miami Coral Park Senior High</h3><span class="cv-meta">2024</span></div>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap mono">Nikos Karakasis, plotted on graph paper.</div>
+</footer>
+<script type="module" src="js/theme.js"></script>
+<script type="module" src="js/cv.js"></script>
+</body>
+</html>
