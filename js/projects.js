@@ -114,6 +114,7 @@ function projectCard(p) {
       a.href = p[key];
       a.target = '_blank';
       a.rel = 'noopener';
+      a.setAttribute('aria-label', `${label}: ${p.title}`);
       row.append(a);
     }
     body.append(row);

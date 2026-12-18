@@ -1,5 +1,5 @@
 /* CV page: on screen it sits on a white "sheet"; in print (cv.pdf) it is a plain A4 page. */
-.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 32px; }
+.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 32px; max-width: 860px; margin: 0 auto; }
 .cv {
   background: #fff; color: #172033;
   border: 1px solid var(--rule); border-radius: var(--r);
@@ -11,24 +11,36 @@
 @media (min-width: 640px) { .cv-head { grid-template-columns: 1fr auto; align-items: end; } }
 .cv h1 { font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1; margin: 0; letter-spacing: -.03em; font-weight: 800; }
 .cv-role { margin: 6px 0 0; color: var(--c1); font-weight: 600; }
-.cv-contact { list-style: none; margin: 0; padding: 0; font-family: var(--mono); font-size: .68rem; line-height: 1.8; overflow-wrap: anywhere; }
+.cv-contact { list-style: none; margin: 0; padding: 0; font-family: var(--mono); font-size: .72rem; line-height: 1.8; overflow-wrap: anywhere; }
 .cv-section { padding: 16px 0 4px; }
 .cv-section h2 { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--c1); margin: 0 0 10px; font-weight: 500; }
 .cv-section p { margin: 0 0 6px; }
 .cv-item { margin-bottom: 12px; break-inside: avoid; }
 .cv-item-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 12px; align-items: baseline; }
 .cv-item h3 { margin: 0; font-size: 1.05rem; font-weight: 800; }
-.cv-meta { font-family: var(--mono); font-size: .62rem; color: var(--muted); }
-.cv-tags { font-family: var(--mono); font-size: .62rem; color: var(--muted); }
+.cv-meta { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
+.cv-tags { font-family: var(--mono); font-size: .72rem; color: var(--muted); }
 .cv-skills { display: grid; grid-template-columns: 1fr; gap: 2px 16px; margin: 0; }
 .cv-skills dt { font-weight: 800; }
 .cv-skills dd { margin: 0 0 8px; }
 @media (min-width: 640px) { .cv-skills { grid-template-columns: 9rem 1fr; } .cv-skills dd { margin: 0 0 4px; } }
 
+@media (max-width: 640px) { .cv { margin: 16px 12px 48px; } }
+.cv-contact a { display: inline-block; padding: 4px 0; }
+[data-theme="dark"] .cv { background: #F2F5F9; border-color: transparent; box-shadow: 0 0 0 1px #2B3A58, 0 20px 60px #0006; }
+
 @media print {
-  @page { size: A4; margin: 14mm; }
-  body { background: #fff !important; font-size: 10pt; line-height: 1.4; }
+  @page { size: A4; margin: 11mm 13mm; }
+  body { background: #fff !important; font-size: 9.2pt; line-height: 1.32; }
+  .cv-contact { line-height: 1.5; }
+  .cv-contact a { padding: 0; }
+  .cv-head { padding-bottom: 10px; }
+  .cv-section { padding: 9px 0 0; }
+  .cv-section h2 { margin-bottom: 5px; }
+  .cv-item { margin-bottom: 7px; }
+  .cv-section p { margin-bottom: 3px; }
+  .cv-skills dd { margin-bottom: 2px; }
   header.top, footer, .no-print, .skip { display: none !important; }
-  .cv { border: 0; margin: 0; padding: 0 !important; max-width: none; }
+  .cv { border: 0; margin: 0; padding: 0 !important; max-width: none; box-shadow: none; background: #fff; }
   .cv a { color: #172033; text-decoration: none; }
 }

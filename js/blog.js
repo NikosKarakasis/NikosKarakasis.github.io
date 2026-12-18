@@ -49,6 +49,7 @@ export async function loadPostList(container, limit) {
 function notFound(container) {
   const back = el('a', 'back-link', '← Back to all posts');
   back.href = 'blog.html';
+  document.title = 'Post not found | Nikos Karakasis';
   container.replaceChildren(el('h1', null, 'Post not found'), el('p', null, "That post doesn't exist (or was moved)."), back);
 }
 
@@ -62,6 +63,8 @@ export async function loadPost(container, slug) {
     if (!res.ok) return notFound(container);
     const article = el('div', 'post-content');
     article.innerHTML = marked.parse(await res.text());
+    // Wide code blocks scroll sideways; make them reachable by keyboard.
+    article.querySelectorAll('pre').forEach((pre) => { pre.tabIndex = 0; pre.setAttribute('aria-label', 'Code sample'); });
     const time = el('time', 'post-date', formatDate(meta.date));
     time.dateTime = meta.date || '';
     const back = el('a', 'back-link', '← All posts');

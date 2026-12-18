@@ -43,13 +43,15 @@
 <!-- HERO: the tagline drawn as a trajectory on a chart -->
 <div class="hero wrap">
   <h1>Nikos Karakasis</h1>
-  <p class="lede"><strong>Student building data science and ML projects end to end</strong>, from cleaning data and testing hypotheses to training models and shipping them as apps people can use.</p>
+  <p class="lede"><strong>Data Science &amp; AI student at Florida International University</strong>, building data science and ML projects end to end, from cleaning data and testing hypotheses to training models and shipping them as apps people can use. <strong>Looking for data science and ML internships.</strong>
+    <span class="lede-facts">FIU Honors College · GPA 3.81 · Miami, FL · graduating Dec 2027</span></p>
 
-  <figure class="plot" aria-label="Chart: career trajectory from aspiring data scientist now toward machine learning engineer next">
-    <div class="plot-head">
+  <figure class="plot" aria-describedby="plot-desc">
+    <p id="plot-desc" class="visually-hidden">Chart: career trajectory from aspiring data scientist now toward machine learning engineer next.</p>
+    <figcaption class="plot-head">
       <span class="mono muted">fig. 0, trajectory</span>
       <span class="mono muted">solid = done, dotted = planned</span>
-    </div>
+    </figcaption>
     <div class="plot-area">
       <span class="axis-label y mono">depth</span>
       <svg viewBox="0 0 600 230" preserveAspectRatio="none" aria-hidden="true">
@@ -85,7 +87,14 @@
   <div class="wrap">
     <div class="sec-head"><h2>About</h2></div>
     <div class="about-grid">
-      <p>I'm a student who takes data projects all the way through, so each one ends as something a person can open and use.</p>
+      <div class="about-text">
+        <img class="about-photo" src="assets/img/nikos.jpg" alt="Photo of Nikos Karakasis" width="120" height="120">
+        <p>I take data projects all the way through, so each one ends as something a person can open and use.</p>
+        <!-- STORY: to remove it, delete everything from here down to "END STORY". -->
+        <p class="story">I moved to the US from Argentina when I was 10. Robot characters in TV shows made me curious about machines that think, that curiosity turned into a love of coding, and it's why I'm working toward becoming a machine learning engineer.</p>
+        <!-- END STORY -->
+        <p class="story">Outside class I taught myself SQL and Power BI, led my team at ShellHacks, and keep going to hackathons and workshops to get hands-on with deep learning.</p>
+      </div>
       <ol class="pipeline" aria-label="How a project goes">
         <li>Clean<span class="mono">outliers, gaps</span></li>
         <li>Test<span class="mono">hypotheses</span></li>
@@ -101,7 +110,7 @@
 <section id="projects">
   <div class="wrap">
     <div class="sec-head"><h2>Projects</h2><span class="mono" id="projects-count"></span></div>
-      <div id="projects-grid" aria-live="polite"></div>
+      <div id="projects-grid"></div>
     </div>
   </section>
 
@@ -120,7 +129,8 @@
       <div class="sec-head"><h2>Contact</h2></div>
       <p class="big">Have a dataset or a role in mind? Get in touch.</p>
       <ul class="contact-list">
-        <li><a href="mailto:PLACEHOLDER">Email <span class="mono">PLACEHOLDER</span></a></li>
+        <li><a href="mailto:nikoskarakasis.101@gmail.com">Email <span class="mono">nikoskarakasis.101@gmail.com</span></a></li>
+        <li><a href="https://www.linkedin.com/in/nikos-k" target="_blank" rel="noopener">LinkedIn <span class="mono">in/nikos-k</span></a></li>
         <li><a href="https://github.com/NikosKarakasis" target="_blank" rel="noopener">GitHub <span class="mono">NikosKarakasis</span></a></li>
         <li><a href="cv.pdf">CV <span class="mono">cv.pdf</span></a></li>
       </ul>

@@ -2,34 +2,34 @@
   {
     "id": "seoul-bike-forecasting",
     "title": "Seoul Bike Demand Forecasting",
-    "kind": "team class project, CAP 3764",
-    "summary": "Forecasts hourly bike rentals in Seoul from 8,760 hourly records. A tuned XGBoost model is checked with an 11-week rolling backtest and served through a FastAPI service and a Streamlit app.",
+    "kind": "3-person class project, CAP 3764",
+    "summary": "Forecasts hourly bike rentals in Seoul a week ahead. I built and compared Linear Regression, Random Forest and XGBoost models on engineered time-series features, explained them with SHAP, and served the tuned XGBoost model through a FastAPI service. It beat all three baselines in every week of an 11-week rolling backtest.",
     "figure": {
       "type": "bars",
-      "caption": "fig. 1, MAE on test week",
+      "caption": "fig. 1, avg MAE over 11 backtest weeks",
       "note": "lower is better",
       "bars": [
-        { "label": "Best baseline", "value": "reference", "width": 100, "tone": "ghost" },
-        { "label": "Tuned XGBoost, MAE 49", "value": "61% lower", "width": 39, "tone": "c1", "valueTone": "delta" }
+        { "label": "Persistence (strongest baseline)", "value": "reference", "width": 100, "tone": "ghost" },
+        { "label": "Tuned XGBoost, MAE 86.8", "value": "54% lower", "width": 46, "tone": "c1", "valueTone": "delta" }
       ]
     },
     "stats": [
-      { "value": "0.967", "label": "R² on test week" },
-      { "value": "8,760", "label": "hourly records" },
-      { "value": "11 wk", "label": "rolling backtest" }
+      { "value": "11/11", "label": "weeks beat all baselines", "tone": "delta" },
+      { "value": "0.91", "label": "avg R², 11-week backtest" },
+      { "value": "0.967", "label": "R² on held-out test week" }
     ],
-    "tags": ["Python", "XGBoost", "SHAP", "Time series", "FastAPI", "Streamlit"],
+    "tags": ["Python", "XGBoost", "scikit-learn", "SHAP", "Time series", "FastAPI"],
     "repo": "https://github.com/NikosKarakasis/CAP_3764_2026_Fall_Team_5"
   },
   {
     "id": "real-hourly",
     "title": "Real Hourly",
-    "kind": "rideshare earnings, analysed",
-    "summary": "Shows rideshare drivers what they really earn per hour after gas, car wear, empty miles and taxes, built on 20.9M real NYC Uber/Lyft trips. In-browser OCR reads earnings screenshots, and a schedule coach searches every hour of the week for better shifts.",
+    "kind": "solo project, rideshare earnings",
+    "summary": "Shows rideshare drivers what they really earn per hour after gas, car wear, empty miles and taxes, built on 20.9M real NYC Uber/Lyft trips. In-browser OCR reads earnings screenshots, and a schedule coach searches every hour of the week for better shifts. The public data has no driver IDs, so idle time and empty miles are labeled, adjustable assumptions.",
     "figure": {
       "type": "bars",
-      "caption": "fig. 2, demo driver, per hour",
-      "note": "$",
+      "caption": "fig. 2, sample driver, modeled",
+      "note": "$ per hour",
       "bars": [
         { "label": "What the app says", "value": "$28.69", "width": 100, "tone": "c2" },
         { "label": "After gas, wear, empty miles, taxes", "value": "$15.19", "width": 52.9, "tone": "c1" }
@@ -38,39 +38,39 @@
     "stats": [
       { "value": "20.9M", "label": "NYC Uber/Lyft trips" },
       { "value": "168", "label": "hours searched per week" },
-      { "value": "+$127", "label": "per week in the demo", "tone": "delta" }
+      { "value": "+$127", "label": "per week, sample driver (modeled)" }
     ],
-    "tags": ["TypeScript", "React", "DuckDB", "Tesseract.js", "Data analysis"],
+    "tags": ["TypeScript", "React", "DuckDB", "SQL", "Tesseract.js", "Data analysis"],
     "repo": "https://github.com/NikosKarakasis/Real_Hourly"
-  },
-  {
-    "id": "sleep-health-dashboard",
-    "title": "Sleep Health Analysis & Prediction",
-    "kind": "began as an Intro to Data Science class project",
-    "summary": "A Streamlit dashboard on a 100k-row sleep dataset: outlier cleaning, correlation analysis, a Welch's t-test, and a Decision Tree that predicts whether someone felt rested.",
-    "figure": {
-      "type": "flow",
-      "caption": "fig. 3, analysis pipeline",
-      "note": "100k rows",
-      "steps": ["100k rows", "IQR clean", "correlations", "Welch's t-test", "decision tree"],
-      "finding": "People who work more hours sleep significantly less."
-    },
-    "tags": ["Python", "pandas", "scikit-learn", "SciPy", "Plotly", "Streamlit"],
-    "repo": "https://github.com/NikosKarakasis/Sleep-Health-Analysis-Prediction-Dashboard"
   },
   {
     "id": "work-for-it",
     "title": "Work For It (RepLock)",
-    "kind": "hackathon project",
-    "summary": "A browser extension that blocks short-form video feeds until you finish a camera-verified workout. On-device pose detection counts real reps.",
+    "kind": "ShellHacks hackathon, team lead",
+    "summary": "A browser extension that blocks short-form video feeds until you do your reps. I led a 3-person team and built the ML side: MediaPipe pose landmarks become joint angles, and a rep counter calibrated to each session counts push-ups and squats, with position and tracking-confidence checks to stop miscounts.",
     "figure": {
       "type": "points",
-      "caption": "fig. 4, pose keypoints",
-      "note": "on-device",
+      "caption": "fig. 3, rep detection pipeline",
+      "note": "MediaPipe",
       "image": "assets/img/pose.svg",
-      "points": ["Camera checks each rep is real", "Pose detection runs on your machine", "No video leaves the device"]
+      "points": ["Pose landmarks → elbow and knee angles", "Rep counter calibrated per session", "Position gate + confidence check stop miscounts"]
     },
-    "tags": ["Computer vision", "Pose estimation", "Browser extension"],
+    "tags": ["Python", "MediaPipe", "Computer vision", "Pose estimation", "FastAPI"],
     "repo": "https://github.com/NikosKarakasis/Work-For-It"
+  },
+  {
+    "id": "sleep-health-dashboard",
+    "title": "Sleep Health Analysis & Prediction",
+    "kind": "Intro to Data Science class project, my first ML model",
+    "summary": "A Streamlit dashboard on a 100k-row sleep dataset: IQR outlier cleaning, correlation analysis, a Welch's t-test on work hours vs. sleep, and a Random Forest model that predicts whether someone felt rested.",
+    "figure": {
+      "type": "flow",
+      "caption": "fig. 4, analysis pipeline",
+      "note": "100k rows",
+      "steps": ["100k rows", "IQR clean", "correlations", "Welch's t-test", "random forest"],
+      "finding": "People who work more hours sleep significantly less."
+    },
+    "tags": ["Python", "pandas", "scikit-learn", "SciPy", "Plotly", "Streamlit"],
+    "repo": "https://github.com/NikosKarakasis/Sleep-Health-Analysis-Prediction-Dashboard"
   }
 ]
